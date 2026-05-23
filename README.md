@@ -95,25 +95,6 @@ install.packages(c("PNSIBGE", "survey", "srvyr", "tidyverse", "gtsummary", "broo
 
 ---
 
-## How to run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/carolinetianeze/pns-2019-r
-   cd pns-2019
-   ```
-
-2. Open R or RStudio and run:
-   ```r
-   source("pns-2019.R")
-   ```
-
-The script will download the microdata automatically on first run (~200 MB). An internet connection is required.
-
-> **Note:** The first download may take a few minutes depending on your connection speed.
-
----
-
 ## Expected outputs
 
 After running the script, the following files will be created in the working directory:
